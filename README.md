@@ -162,7 +162,8 @@ The following apps are NWC wallet services with access to the APIs of the wallet
 
 #### Messengers & Group Chats
  - [0xChat](https://0xchat.com/) - Chat app built on the Nostr protocol with encrypted group chats
- - [White Noise](https://github.com/parres-hq/whitenoise) - Signal-like secure mesasging app over Nostr 
+ - [NWC Telegram Paywall](https://github.com/rolznz/nwc-telegram-paywall) - Simple paywall page that hands out 1-time-use invites to a private group
+ - [White Noise](https://github.com/parres-hq/whitenoise) - Signal-like secure mesasging app over Nostr
 
 #### Miscellaneous
  - [Blotto](https://lnfly.albylabs.com/api/apps/199/view) - Participate in lightning lottery. Buy lottery tickets and win prizes
