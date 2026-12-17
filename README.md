@@ -34,6 +34,7 @@ Users connect wallets instantly – no Nostr account required. Apps orchestrate 
 
 ## NWC Wallets
 - [Alby Hub](https://albyhub.com/) - Self-custodial lightning node with wallet and most seamless NWC service
+- [allod](https://allod.me/) - LDK-server wallet with full NWC support and zero third party dependencies for operating.
 - [Bankify](https://supertestnet.github.io/bankify/) - Turn any cashu mint into a lightning wallet with NWC support
 - [Blitz](https://blitzwalletapp.com/) - Self-custodial spark and lighting wallet
 - [Buho](https://home.mybuho.de/) - Community-drive custodial web wallet for individuals and buisnesses
