@@ -228,6 +228,7 @@ The following apps are NWC wallet services with access to the APIs of the wallet
 - [Alby Browser Extension](https://getalby.com/#extension) - Connect your wallets and surf the web of bitcoin apps
 - [Alby CLI](https://github.com/getAlby/cli) - CLI for Nostr Wallet Connect (NIP-47) with lightning tools
 - [Alby Go](https://albygo.com/) - The simplest mobile NWC wallet interface. Supports connecting multiple wallets and authorizing connecting apps or websties to the connected NWC wallet
+- [allod](https://zapstore.dev/apps/me.allod) - NWC wallet interface for android with all NWC extensions (bolt12, BIP-321, BIP-353) with UnifiedPush support
 - [Avocadough](https://avocadough.xyz/) - Open source iOS NWC wallet interface
 - [BitBanana](https://bitbanana.app/) - Mobile lightning wallet and node management for Android
 - [Bitvora](https://bitvora.com/) - Bitcoin lightning API platform for businesses
