@@ -91,6 +91,7 @@ The following apps are NWC wallet services with access to the APIs of the wallet
 - [Alby Bitcoin Payments Skill](https://github.com/getAlby/alby-cli-skill/) - Teach your AI agent how to use a lightning wallet
 - [Cascdr](https://cascdr.xyz/) - Build chained workflows of AI apps and API services
 - [l402-bridge](https://github.com/lamporun/l402-bridge) - Local proxy that lets any OpenAI-compatible tool pay L402 inference sellers from any NWC wallet, within spending limits
+- [Lightning Enable MCP](https://github.com/refined-element/lightning-enable-mcp) - MCP server that lets your AI agent pay for L402 APIs from your wallet, within a daily budget; connects in one click with Nostr Wallet Auth
 - [LNFly](https://lnfly.albylabs.com/?ref=blog.getalby.com) - Prototype lightning apps with a single prompt
 - [mesh-nwc-wallet](https://github.com/getAlby/mesh-nwc-wallet) - Wallet plugin for [mesh-llm](https://github.com/Mesh-LLM/mesh-llm) to pay for and receive payments for AI inference with any NWC wallet (experimental)
 - [n8n-nodes-nwc](https://github.com/matjaz/n8n-nodes-nwc) - Custom n8n nodes for Nostr Wallet Connect (NWC) protocol integration
