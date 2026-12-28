@@ -166,6 +166,7 @@ The following apps are NWC wallet services with access to the APIs of the wallet
 
 #### Messengers & Group Chats
  - [0xChat](https://0xchat.com/) - Chat app built on the Nostr protocol with encrypted group chats
+ - [nostr.buzz](https://nostr.buzz/) - Private messenger and social client over Nostr, with zaps paid through NWC
  - [NWC Telegram Paywall](https://github.com/rolznz/nwc-telegram-paywall) - Simple paywall page that hands out 1-time-use invites to a private group
  - [White Noise](https://github.com/parres-hq/whitenoise) - Signal-like secure mesasging app over Nostr
 
