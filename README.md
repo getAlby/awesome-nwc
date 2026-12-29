@@ -111,11 +111,11 @@ The following apps are NWC wallet services with access to the APIs of the wallet
 - [Start with Bitcoin](https://www.startwithbitcoin.com/) - Give your AI agents identity, wallet, and autonomous payment capabilities using Lightning Network and Nostr
 
 #### Exchanges
+ - [Aureo](https://www.aureobitcoin.com/) - Mexican bitcoin exchange with NWC integration 
  - [B2B Central](https://b2p-central.com/) - Crypto swap exchange aggregator
  - [Bitcoin Well](https://bitcoinwell.com/) - Bitcoin exchange that sends purchased bitcoin directly to your wallet
  - [Bringin](https://bringin.xyz/) - Sell bitcoin from your wallet directly to IBAN accounts
  - [Mostro](https://mostro.network/) - Non-custodial P2P Bitcoin exchange on lightning network & Nostr
- - [Swapido](https://www.swapido.com/) - Mexican bitcoin exchange with NWC integration 
  - [Wave.space](https://www.wave.space/card) - Live on bitcoin using a debit card with automatic topups powered by NWC
 
 #### Finance, Accounting & Payment Tools
